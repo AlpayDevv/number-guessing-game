@@ -25,7 +25,7 @@ A simple and interactive number guessing game built with React.
 Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/AlpayDevv/number-guessing-game.git
 ```
 
 Navigate to the project folder:
