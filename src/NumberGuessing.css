@@ -1,0 +1,70 @@
+body {
+  background-color: #f4f3f8;
+}
+
+.game-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.game-card {
+  background-color: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  width: 450px;
+  max-width: 90%;
+  text-align: center;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid gray;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+input:focus {
+  outline: none;
+  border-color: #8b5cf6;
+}
+
+button {
+  background-color: #8b5cf6;
+  color: white;
+  margin-top: 12px;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  width: 100%;
+}
+
+button:hover {
+  background-color: #7c3aed;
+}
+
+button:disabled {
+  background-color: #c4b5fd;
+  cursor: not-allowed;
+}
+
+.error-message {
+  color: red;
+}
+
+.success-message {
+  color: green;
+  font-weight: bold;
+}
+
+.attempts {
+  margin-top: 20px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #6b21a8;
+}

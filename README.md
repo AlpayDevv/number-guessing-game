@@ -1,0 +1,58 @@
+# Number Guessing Game
+
+A simple and interactive number guessing game built with React.
+
+## Features
+
+- Random number generation between 1 and 20
+- Instant feedback: Too high or Too low
+- Input validation (whole numbers only)
+- Attempt counter
+- Success message showing the number of attempts
+- Restart option to play again
+
+## Technologies Used
+
+- React
+- JavaScript
+- CSS
+- Vite
+
+## Getting Started
+
+### Installation
+
+Clone the repository:
+
+```bash
+git clone YOUR_REPOSITORY_URL
+```
+
+Navigate to the project folder:
+
+```bash
+cd number-guessing
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal.
+
+## What I Learned
+
+- Managing state with React `useState`
+- Handling user input with controlled components
+- Conditional rendering
+- Event handling
+- JavaScript conditional statements and validation
+- Styling React components with CSS
