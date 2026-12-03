@@ -35,7 +35,7 @@ git clone https://github.com/AlpayDevv/number-guessing-game.git
 Navigate to the project folder:
 
 ```bash
-cd number-guessing
+cd number-guessing-game
 ```
 
 Install dependencies:
