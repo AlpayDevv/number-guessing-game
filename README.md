@@ -11,6 +11,10 @@ A simple and interactive number guessing game built with React.
 - Success message showing the number of attempts
 - Restart option to play again
 
+## Screenshot
+
+![Number Guessing Game](screenshots/number-guessing-game.png)
+
 ## Technologies Used
 
 - React
